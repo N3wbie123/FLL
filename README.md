@@ -31,16 +31,6 @@ FIRST LEGO League Challenge **2026–2027 BIOGLOW** 시즌, 팀 **HEXMAX (0x7FF)
 - **혁신프로젝트 코드 (이 저장소):** Git으로 버전을 관리하며, 팀 내부 **HEXMAX 아카이브**(Google Apps Script)가 `main` 브랜치를 **30분 간격으로 단방향 미러링**해 열람·다운로드 전용으로 제공합니다.
 - **로봇게임 코드 (`.llsp3`) & 팀 일지 (`.md`):** 바이너리 버전 누적과 일지 관리를 위해 이 저장소에 올리지 않고 내부 Google Drive 아카이브에서 별도로 관리합니다.
 
-## 폴더 구조
-
-```text
-FLL/
-├── arduino/       # Arduino Uno 테스트 리그·검증 보조 코드 (.ino 등)
-├── microbit/      # micro:bit V2 감지·통신·분류 코드 (.py 등)
-├── docs/          # 배선도, 네트워크 구성도, 실험 요약 자료
-└── README.md
-```
-
 ## 시작하기 / 검증 참고
 
 ```bash
