@@ -5,7 +5,6 @@ FIRST LEGO League Challenge **2026–2027 BIOGLOW** 시즌, 팀 **HEXMAX (0x7FF)
 
 ![Season](https://img.shields.io/badge/FLL-2026--2027%20BIOGLOW-2e7d32)
 ![Hardware](https://img.shields.io/badge/Hardware-micro%3Abit%20V2%20%7C%20Arduino%20Uno-1a73e8)
-![Sync](https://img.shields.io/badge/Mirror-Read--only%20Archive-5c6b7a)
 
 ---
 
